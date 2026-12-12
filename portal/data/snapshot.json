@@ -5,7 +5,8 @@
       "name": "Beamer B204",
       "brand": "Epson",
       "model": "EB-X49",
-      "location": "Gebouw B / B204",
+      "building": "B",
+      "room": "B204",
       "purchase_date": "2021-08-15",
       "quirks": [
         "Selecteer HDMI 1. Nog geen beeld? Probeer de reserve-HDMI-kabel."
