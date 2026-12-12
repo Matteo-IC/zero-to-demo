@@ -1,0 +1,37 @@
+{
+  "assets": [
+    {
+      "token": "a7f3c9d1",
+      "name": "Beamer B204",
+      "brand": "Epson",
+      "model": "EB-X49",
+      "location": "Gebouw B / B204",
+      "purchase_date": "2021-08-15",
+      "quirks": [
+        "Selecteer HDMI 1. Nog geen beeld? Probeer de reserve-HDMI-kabel."
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "key": "b204-hdmi-closed",
+      "asset_token": "a7f3c9d1",
+      "title": "Geen beeld op HDMI 1",
+      "content": "De beamer toont geen signaal.",
+      "status": "closed",
+      "solution": "De reserve-HDMI-kabel werkte.",
+      "technician": "Demo-technicus",
+      "date": "2026-11-30T10:20"
+    },
+    {
+      "key": "b204-hdmi-open",
+      "asset_token": "a7f3c9d1",
+      "title": "Geen beeld op HDMI 1",
+      "content": "De beamer toont geen signaal.",
+      "status": "open",
+      "solution": "",
+      "technician": "",
+      "date": "2026-12-12T08:14"
+    }
+  ]
+}
